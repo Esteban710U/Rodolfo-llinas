@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Obras Destacadas - Rodolfo Llinás</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet" />
+    
+    
+  </head>
+  <body>
+
+    <div class="header">
+      <nav>
+        <ul>
+          <li><a href="index.html">inicio</a></li>
+          <li><a href="sobre.html">sobre Rodolfo</a></li>
+          <li><a href="historia.html">Mi historia</a></li>
+          <li><a href="obras.html">Obras Destacadas</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <section class="seccion-obras">
+      <h1>Obras más destacadas</h1>
+      <p class="descripcion-obras">
+        A lo largo de su trayectoria, Rodolfo Llinás ha publicado libros y
+        artículos científicos que han contribuido al desarrollo de la
+        neurociencia moderna. Estas son algunas de sus obras más reconocidas.
+      </p>
+
+      <div class="contenedor-obras">
+        
+        <div class="tarjeta-obra">
+          <img src="img/dificil.png" alt="I of the Vortex" />
+          <h2>La pregunta dificil</h2>
+          <p>
+            Publicado en 2001, es una de las obras más importantes de Llinás. Explica cómo el cerebro genera la mente y la conciencia mediante la actividad de las neuronas.
+          </p>
+        </div>
+
+        <div class="tarjeta-obra">
+          <img src="img/elyo.jpg" alt="El cerebro y el mito del yo" />
+          <h2>El cerebro y el mito del yo</h2>
+          <p>
+            Libro de divulgación científica donde explica de forma sencilla el funcionamiento del cerebro y cómo se construye nuestra percepción del mundo.
+          </p>
+        </div>
+
+        <div class="tarjeta-obra">
+          <img src="img/investigacion.png" alt="Investigaciones científicas" />
+          <h2>Investigaciones científicas</h2>
+          <p>
+            Más de 700 publicaciones sobre fisiología neuronal, cerebelo, conciencia y funcionamiento del sistema nervioso, consideradas referencia mundial.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="footer">
+      <h2>Rodolfo Llinás</h2>
+      <p>
+        Neurocientífico colombiano y referente mundial en el estudio del cerebro
+        y la conciencia.
+      </p>
+
+      <div class="footer-menu">
+        <a href="index.html">Inicio</a>
+        <a href="sobre.html">Sobre mi</a>
+        <a href="historia.html">Mi historia</a>
+        <a href="contacto.html">contacto</a>
+      </div>
+
+      <p class="c">© 2026</p>
+    </footer>
+
+    <script>
+      document.getElementById('formContacto').addEventListener('submit', function(event) {
+        event.preventDefault(); // Evita que la página se recargue
+        
+        // Captura de datos usando las variables correctas
+        var nombre = document.getElementById('nombre').value;
+        var correo = document.getElementById('correo').value;
+        var mensaje = document.getElementById('mensaje').value;
+        
+        // Tu número de WhatsApp con el código de país (Ej: 57 para Colombia)
+        var telefono = "573000000000"; 
+        
+        // Estructura del texto final que llegará a tu celular
+        var textoWhatsapp = "Hola, mi nombre es " + nombre + " (" + correo + "). " + mensaje;
+        
+        // Codificar el texto para que sea válido en una URL
+        var url = "https://wa.me/" + telefono + "?text=" + encodeURIComponent(textoWhatsapp);
+        
+        // Abrir la pestaña de WhatsApp
+        window.open(url, '_blank');
+      });
+    </script>
+
+  </body>
+</html>

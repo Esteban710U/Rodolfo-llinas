@@ -1,0 +1,410 @@
+body {
+  min-height: 100vh; /* Cambiado a min-height para que el fondo no se corte al estirarse en celulares */
+  margin: 0;
+  background-color: white;
+  background-image: radial-gradient(#e6ded4 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-attachment: fixed;
+  font-family: "Comic Sans MS", cursive;
+}
+.header {
+  width: 100%;
+  text-align: center;
+}
+
+nav {
+  background-color: #2c1d11; 
+  padding: 15px;
+  font-family: 'Chewy', cursive;
+  color: black;
+  text-shadow: 
+     1px 1px 0px purple,
+     -1px -1px 0px purple;
+}
+
+nav ul {
+  list-style: none;
+  justify-content: center;
+  display: flex;
+  gap: 150px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #f5efe6; 
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #d4a373;
+}
+
+.contenedor {
+  width: 100%;
+  height: 450px;
+  
+  background-color: white;
+  color: #2c1d11; 
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  box-shadow: 0 4px 20px rgba(44, 29, 17, 0.05); 
+}
+
+.texto {
+  width: 75%;
+  height: 50px;
+  margin-left: 20px;
+}
+
+.img {
+  width: 500px;
+  height: 400px;
+  border-radius: 120px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.logros {
+  width: 550px;
+  height: 100px;
+  background-color: transparent;
+  color: #2c1d11; 
+  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.tarjetas {
+  width: auto;
+  height: auto;
+  gap: 20px;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.tarjetas:hover {
+  transform: translateY(-10px);
+  color: white;
+  background-color: brown;
+}
+
+
+.footer {
+  background: #1f140a; 
+  color: #f5efe6; 
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 40px;
+}
+
+.footer h2 {
+  color: #d4a373; 
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: #a9927d;
+  margin-bottom: 20px;  /* espacio con otros elementos */
+}
+
+.footer-menu {
+  margin-bottom: 20px;
+}
+
+.footer-menu a {
+  color: #f5efe6;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.footer-menu a:hover {
+  color: #d4a373; 
+}
+
+.c {
+  font-size: 14px;
+  color: #8a7a6b; 
+}
+
+/* sobre rodolfo */
+.carrusel {
+  position: relative;
+  max-width: 600px;
+  margin: auto;
+  overflow: hidden;  /*imagenes no se salgan hacia la derecha*/
+  border: 1px solid #ccc;
+  font-family: sans-serif;
+  margin-top: 30px;
+}
+
+.track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.slide {
+  min-width: 100%;
+  background: #fff;
+}
+
+.slide img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 15px;
+  text-align: center;
+}
+
+.info p{
+  margin: 0; color: #666;
+}
+
+/* Botones básicos */
+.btn {
+  position: absolute;
+  top: 35%; /* Centrados respecto a la foto */
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+.prev { left: 0; } /*pegate a la maxima derecha posible del contenedor gracias al 0*/
+.next { right: 0; }
+
+/* seccion historia rodolfo llinas */
+.historia{
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+}
+
+.historia1{
+  width: 100%;
+  height: 180px;
+  display: flex;
+  background-color: white;
+  justify-content: center;
+  text-align: center;
+  gap: 80px;
+  padding: 10px;
+  margin-top: 40px;
+}
+
+.tarjetas1{
+  width: 300px;
+  height: 200px;
+  background-color: white;
+  color: black;
+  gap: 180px
+}
+
+/*---------------------------------linea del tiempo-------------------------------------------*/
+.titulo_linea{
+  text-align: center;
+}
+
+.linea-tiempo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 100px auto;
+  font-family: Arial, sans-serif;
+}
+
+.tarjeta {
+  flex: 1; /*display flex pero con espacio igual de uno a otro*/
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  cursor: pointer; /*manito en vez de cursor*/
+  background-color: #2c1d11; 
+}
+
+.tarjeta h3 {
+  margin: 0;
+  font-size: 32px;
+}
+
+/*apaga la p*/
+.tarjeta p {
+  display: none;
+  margin: 10px 0 0 0;
+  font-size: 14px;
+  line-height: 1.4; /* espacio entre renglones*/
+}
+
+.tarjeta:hover p {
+  display: block;
+}
+
+.arriba {
+  margin-top: -60px;
+}
+
+.abajo {
+  margin-top: 60px;
+}
+
+/* seccion obras destacadas */
+.seccion-obras {
+  width: 100%;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.descripcion-obras {
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  padding: 0 20px;
+  font-size: 18px;
+  color: #2c1d11;
+}
+
+.contenedor-obras {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.tarjeta-obra {
+  width: 300px;
+  background-color: #2c1d11;
+  color: #f5efe6;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-sizing: border-box; 
+}
+
+.tarjeta-obra img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 15px; /*abajo*/
+}
+
+.tarjeta-obra h2 {
+  color: #d4a373;
+  margin: 10px 0;
+  font-size: 22px;
+}
+
+.tarjeta-obra p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #f5efe6;
+}
+
+
+/* ==========================================================================
+   ADAPTACIÓN RESPONSIVA (MEDIA QUERIES)
+   ========================================================================== */
+
+/* --- AJUSTES PARA PANTALLAS MEDIANAS (Tablets de menos de 1024px) --- */
+@media (max-width: 1024px) {
+  nav ul {
+    gap: 40px; /* Achicamos el espacio de la barra de navegación */
+  }
+
+  .linea-tiempo {
+    max-width: 90%;
+    gap: 10px;
+  }
+}
+
+/* --- AJUSTES PARA CELULARES (Pantallas de menos de 768px) --- */
+@media (max-width: 768px) {
+  
+  /* Navegación vertical */
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* Contenedor del Home adaptable */
+  .contenedor {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .texto {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  /* Reajuste de imagen fija a un tamaño fluido */
+  .img {
+    width: 90%;
+    height: auto;
+    border-radius: 40px;
+  }
+
+  /* Grid de logros */
+  .logros {
+    width: 100%;
+    height: auto;
+    grid-template-columns: 1fr; /* Una columna por logro */
+    gap: 15px;
+  }
+
+  /* Tarjetas de Historia */
+  .historia1 {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .tarjetas1 {
+    width: 90%;
+    height: auto;
+  }
+
+
+  .linea-tiempo {
+    flex-direction: column;
+    gap: 25px;
+    padding: 0 20px;
+    margin: 40px auto;
+  }
+
+  .tarjeta {
+    width: 100%;
+  }
+
+  /* Eliminamos los saltos arriba/abajo para que queden alineados */
+  .arriba, .abajo {
+    margin-top: 0;
+  }
+
+  /* Ajustes en los enlaces del pie de página */
+  .footer-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
